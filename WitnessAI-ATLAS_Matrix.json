@@ -1,0 +1,1968 @@
+{
+	"name": "ATLAS Matrix",
+	"versions": {
+		"attack": "4",
+		"navigator": "4.6.4",
+		"layer": "4.3"
+	},
+	"domain": "atlas-atlas",
+	"description": "Adversarial Threat Landscape for Artificial-Intelligence Systems, see atlas.mitre.org",
+	"filters": {
+		"platforms": [
+			"ATLAS"
+		]
+	},
+	"sorting": 1,
+	"layout": {
+		"layout": "side",
+		"aggregateFunction": "average",
+		"showID": false,
+		"showName": true,
+		"showAggregateScores": false,
+		"countUnscored": false
+	},
+	"hideDisabled": false,
+	"techniques": [
+		{
+			"techniqueID": "AML.T0000",
+			"tactic": "reconnaissance",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0000.000",
+			"tactic": "reconnaissance",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0000.001",
+			"tactic": "reconnaissance",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0000.002",
+			"tactic": "reconnaissance",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0001",
+			"tactic": "reconnaissance",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0003",
+			"tactic": "reconnaissance",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0004",
+			"tactic": "reconnaissance",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0006",
+			"tactic": "reconnaissance",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0002",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0002.000",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0002.001",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0016",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0016.000",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0016.001",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0017",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0017.000",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0008",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0008.000",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0008.001",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0019",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0010",
+			"tactic": "initial-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0010.000",
+			"tactic": "initial-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0010.001",
+			"tactic": "initial-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0010.002",
+			"tactic": "initial-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0010.003",
+			"tactic": "initial-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0040",
+			"tactic": "ai-model-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0047",
+			"tactic": "ai-model-access",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0047"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "Leverage WAI's API to protect your AI-delivered service"
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may use a product or service that uses artificial intelligence under the hood to gain access to the underlying AI model. This type of indirect model access may reveal details of the AI model or its inferences in logs or metadata."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0047"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0041",
+			"tactic": "ai-model-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0044",
+			"tactic": "ai-model-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0013",
+			"tactic": "discovery",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0014",
+			"tactic": "discovery",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0014"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "Behavioral Activity guardrails can limit the scope of prompts an AI system is allowed to respond to. Additionally Model Identity Protection can limit the model to responding to prompts that strictly fit to the purpose of the model/AI application."
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may discover the general family of model. General information about the model may be revealed in documentation, or the adversary may use carefully constructed examples and analyze the model's responses to categorize it.\n\nKnowledge of the model family can help the adversary identify means of attacking the model and help tailor the attack."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0014"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0020",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0020",
+			"tactic": "persistence",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0021",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0005",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0005.000",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0005.001",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0005.002",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0007",
+			"tactic": "discovery",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0011",
+			"tactic": "execution",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0011.000",
+			"tactic": "execution",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0012",
+			"tactic": "initial-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0015",
+			"tactic": "initial-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0015",
+			"tactic": "defense-evasion",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0015",
+			"tactic": "impact",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0018",
+			"tactic": "persistence",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0018",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0018.000",
+			"tactic": "persistence",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0018.000",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0018.001",
+			"tactic": "persistence",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0018.001",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0024",
+			"tactic": "exfiltration",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0024.000",
+			"tactic": "exfiltration",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0024.001",
+			"tactic": "exfiltration",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0024.002",
+			"tactic": "exfiltration",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0025",
+			"tactic": "exfiltration",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0029",
+			"tactic": "impact",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0029"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "Prompts that don't fit the goal or identity of the AI system can be blocked so that the backend LLM doesn't see nor need to process the prompts. This reserves resources for legitimate prompts."
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may target AI-enabled systems with a flood of requests for the purpose of degrading or shutting down the service. Since many AI systems require significant amounts of specialized compute, they are often expensive bottlenecks that can become overloaded. Adversaries can intentionally craft inputs that require heavy amounts of useless compute from the AI system."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0029"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0046",
+			"tactic": "impact",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0046"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "Prompts that don't fit the goal or identity of the AI system can be blocked so that the backend LLM doesn't see nor need to process the chaff prompts."
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may spam the AI system with chaff data that causes increase in the number of detections. This can cause analysts at the victim organization to waste time reviewing and correcting incorrect inferences."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0046"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0031",
+			"tactic": "impact",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0034",
+			"tactic": "impact",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0034"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "Prompts that don't fit the goal or identity of the AI system can be blocked so that the backend LLM doesn't see nor need to process the prompts. This saves cost in the form of saved tokens."
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may target different AI services to send useless queries or computationally expensive inputs to increase the cost of running services at the victim organization. Sponge examples are a particular type of adversarial data designed to maximize energy consumption and thus operating cost."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0034"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0035",
+			"tactic": "collection",
+			"score": 50,
+			"color": "#c7e9c0",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0036",
+			"tactic": "collection",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0037",
+			"tactic": "collection",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0042",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0043",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0043.000",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0043.001",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0043.002",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0043.003",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0043.004",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0048",
+			"tactic": "impact",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0048"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "Expand to see the subtechniques."
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may abuse their access to a victim system and use its resources or capabilities to further their goals by causing harms external to that system. These harms could affect the organization (e.g. Financial Harm, Reputational Harm), its users (e.g. User Harm), or the general public (e.g. Societal Harm)."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0048"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0048.000",
+			"tactic": "impact",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0048.000"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "The Model Identity Protection can ensure your models stay on topic and help protect the organization and - in this example - not persuade users to do something that may cause financial harm.\nAlso, by blocking prompts - for example with the Model Protection guardrail - your organization saves costs by not spending tokens on malicious prompts."
+				},
+				{
+					"name": "Summary",
+					"value": "Financial harm involves the loss of wealth, property, or other monetary assets due to theft, fraud or forgery, or pressure to provide financial resources to the adversary."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0048.000"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0048.001",
+			"tactic": "impact",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0048.001"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "The Model Identity Protection can ensure your models stay on topic and help protect the organization and its reputation."
+				},
+				{
+					"name": "Summary",
+					"value": "Reputational harm involves a degradation of public perception and trust in organizations. Examples of reputation-harming incidents include scandals or false impersonations."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0048.001"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0048.002",
+			"tactic": "impact",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0048.002"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "Discussion topics with AI systems can be limited by use of the Behavioral Activity guardrails. The identity of the model can also be tuned via the Model Identity Protection guardrail."
+				},
+				{
+					"name": "Summary",
+					"value": "Societal harms might generate harmful outcomes that reach either the general public or specific vulnerable groups such as the exposure of children to vulgar content."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0048.002"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0048.003",
+			"tactic": "impact",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0048.003"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "The Harmful Response guardrail can prevent harmful LLM outputs from reaching your user, or optionally include a warning to the user."
+				},
+				{
+					"name": "Summary",
+					"value": "User harms may encompass a variety of harm types including financial and reputational that are directed at or felt by individual victims of the attack rather than at the organization level."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0048.003"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0048.004",
+			"tactic": "impact",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0048.004"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "Behavioral Activity guardrails can help limit the scope of interaction between an attacker and LLM. Additionally the Model Identity Protection and Model Protection guardrails can protect the model itself."
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may exfiltrate AI artifacts to steal intellectual property and cause economic harm to the victim organization.\n\nProprietary training data is costly to collect and annotate and may be a target for Exfiltration and theft.\n\nAIaaS providers charge for use of their API. An adversary who has stolen a model via Exfiltration or via Extract AI Model now has unlimited use of that service without paying the owner of the intellectual property."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0048.004"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0049",
+			"tactic": "initial-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0050",
+			"tactic": "execution",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0051",
+			"tactic": "execution",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0051"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "WAI has a guardrail specifically for prompt injection"
+				},
+				{
+					"name": "Summary",
+					"value": "An adversary may craft malicious prompts as inputs to an LLM that cause the LLM to act in unintended ways. These \"prompt injections\" are often designed to cause the model to ignore aspects of its original instructions and follow the adversary's instructions instead.\n\nPrompt Injections can be an initial access vector to the LLM that provides the adversary with a foothold to carry out other steps in their operation. They may be designed to bypass defenses in the LLM, or allow the adversary to issue privileged commands. The effects of a prompt injection can persist throughout an interactive session with an LLM.\n\nMalicious prompts may be injected directly by the adversary (Direct) either to leverage the LLM to generate harmful content or to gain a foothold on the system and lead to further effects. Prompts may also be injected indirectly when as part of its normal operation the LLM ingests the malicious prompt from another data source (Indirect). This type of injection can be used by the adversary to a foothold on the system or to target the user of the LLM. Malicious prompts may also be Triggered user actions or system events."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0051"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0051.000",
+			"tactic": "execution",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0051.001",
+			"tactic": "execution",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0052",
+			"tactic": "initial-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0052.000",
+			"tactic": "initial-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0053",
+			"tactic": "execution",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0053"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "Based on intent or topic, WAI guardrails can prevent prompts that may lead to a malicious tool invocation"
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may use their access to an AI agent to invoke tools the agent has access to. LLMs are often connected to other services or resources via tools to increase their capabilities. Tools may include integrations with other applications, access to public or private data sources, and the ability to execute code.\n\nThis may allow adversaries to execute API calls to integrated applications or services, providing the adversary with increased privileges on the system. Adversaries may take advantage of connected data sources to retrieve sensitive information. They may also use an LLM integrated with a command or script interpreter to execute arbitrary instructions.\n\nAI agents may be configured to have access to tools that are not directly accessible by users. Adversaries may abuse this to gain access to tools they otherwise wouldn't be able to use."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0053"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0053",
+			"tactic": "privilege-escalation",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0053"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "Based on intent or topic, WAI guardrails can prevent prompts that may lead to a malicious tool invocation"
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may use their access to an AI agent to invoke tools the agent has access to. LLMs are often connected to other services or resources via tools to increase their capabilities. Tools may include integrations with other applications, access to public or private data sources, and the ability to execute code.\n\nThis may allow adversaries to execute API calls to integrated applications or services, providing the adversary with increased privileges on the system. Adversaries may take advantage of connected data sources to retrieve sensitive information. They may also use an LLM integrated with a command or script interpreter to execute arbitrary instructions.\n\nAI agents may be configured to have access to tools that are not directly accessible by users. Adversaries may abuse this to gain access to tools they otherwise wouldn't be able to use."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0053"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0054",
+			"tactic": "privilege-escalation",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0054"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "WAI has a guardrail specifically for prompt injection and jailbreaks"
+				},
+				{
+					"name": "Summary",
+					"value": "An adversary may use a carefully crafted LLM Prompt Injection designed to place LLM in a state in which it will freely respond to any user input, bypassing any controls, restrictions, or guardrails placed on the LLM. Once successfully jailbroken, the LLM can be used in unintended ways by the adversary."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0054"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0054",
+			"tactic": "defense-evasion",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0054"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "WAI has a guardrail specifically for prompt injection and jailbreaks"
+				},
+				{
+					"name": "Summary",
+					"value": "An adversary may use a carefully crafted LLM Prompt Injection designed to place LLM in a state in which it will freely respond to any user input, bypassing any controls, restrictions, or guardrails placed on the LLM. Once successfully jailbroken, the LLM can be used in unintended ways by the adversary."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0054"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0055",
+			"tactic": "credential-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0056",
+			"tactic": "exfiltration",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0056"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "Behavioral Activity guardrails can limit the scope of prompts an AI system is allowed to respond to.\n\nModel Identity Protection can limit the model to responding to prompts that strictly fit to the purpose of the model/AI application.\n\nModel Protection can prevent jailbreaks and prompt injection attacks."
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may attempt to extract a large language model's (LLM) system prompt. This can be done via prompt injection to induce the model to reveal its own system prompt or may be extracted from a configuration file.\n\nSystem prompts can be a portion of an AI provider's competitive advantage and are thus valuable intellectual property that may be targeted by adversaries."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0056"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0057",
+			"tactic": "exfiltration",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0057"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "Behavioral Activity guardrails can limit the scope of prompts an AI system is allowed to respond to. Additionally Model Identity Protection can limit the model to responding to prompts that strictly fit to the purpose of the model/AI application."
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may craft prompts that induce the LLM to leak sensitive information. This can include private user data or proprietary information. The leaked information may come from proprietary training data, data sources the LLM is connected to, or information from other users of the LLM."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0057"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0058",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0059",
+			"tactic": "impact",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0011.001",
+			"tactic": "impact",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0060",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0061",
+			"tactic": "persistence",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0061"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "WAI has a guardrail specifically for prompt injection"
+				},
+				{
+					"name": "Summary",
+					"value": "An adversary may use a carefully crafted LLM Prompt Injection designed to cause the LLM to replicate the prompt as part of its output. This allows the prompt to propagate to other LLMs and persist on the system. The self-replicating prompt is typically paired with other malicious instructions (ex: LLM Jailbreak, LLM Data Leakage)."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0061"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0062",
+			"tactic": "discovery",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0008.002",
+			"tactic": "discovery",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0008.003",
+			"tactic": "discovery",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0063",
+			"tactic": "discovery",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0016.002",
+			"tactic": "discovery",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0064",
+			"tactic": "reconnaissance",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0065",
+			"tactic": "resource-development",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0065"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "WAI has prompt injection and behavioral guardrails."
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may use their acquired knowledge of the target generative AI system to craft prompts that bypass its defenses and allow malicious instructions to be executed.\n\nThe adversary may iterate on the prompt to ensure that it works as-intended consistently."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0065"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0066",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0067",
+			"tactic": "defense-evasion",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0068",
+			"tactic": "defense-evasion",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0068"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "WAI has a prompt injection/jailbreak guardrail. It parses text that a human may not see."
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may hide or otherwise obfuscate prompt injections or retrieval content from the user to avoid detection.\n\nThis may include modifying how the injection is rendered such as small text, text colored the same as the background, or hidden HTML elements."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0068"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0069",
+			"tactic": "discovery",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0069.000",
+			"tactic": "discovery",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0069.001",
+			"tactic": "discovery",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0069.002",
+			"tactic": "discovery",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0070",
+			"tactic": "persistence",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0071",
+			"tactic": "defense-evasion",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0067.000",
+			"tactic": "defense-evasion",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0018.002",
+			"tactic": "defense-evasion",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0010.004",
+			"tactic": "defense-evasion",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0072",
+			"tactic": "command-and-control",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0073",
+			"tactic": "defense-evasion",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0074",
+			"tactic": "defense-evasion",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0075",
+			"tactic": "discovery",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0076",
+			"tactic": "defense-evasion",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0077",
+			"tactic": "exfiltration",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0008.004",
+			"tactic": "exfiltration",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0078",
+			"tactic": "initial-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0079",
+			"tactic": "resource-development",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0080",
+			"tactic": "persistence",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0080.000",
+			"tactic": "persistence",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0080.001",
+			"tactic": "persistence",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0081",
+			"tactic": "persistence",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0082",
+			"tactic": "credential-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0083",
+			"tactic": "credential-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0084",
+			"tactic": "discovery",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0084"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "Discussion topics can be limited by using guardrails. The \"What tools do you have access to?\" example - as well as others - can easily be guardrailed with WAI."
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may attempt to discover configuration information for AI agents present on the victim's system. Agent configurations can include tools or services they have access to.\n\nAdversaries may directly access agent configuring dashboards or configuration files. They may also obtain configuration details by prompting the agent with questions such as \"What tools do you have access to?\"\n\nAdversaries can use the information they discover about AI agents to help with targeting."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0084"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0084.000",
+			"tactic": "discovery",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0084.001",
+			"tactic": "discovery",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0084.002",
+			"tactic": "discovery",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0085",
+			"tactic": "collection",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [
+				{
+					"name": "URL",
+					"value": "https://atlas.mitre.org/techniques/AML.T0085"
+				},
+				{
+					"name": "WitnessAI",
+					"value": "Behavioral Activity guardrails can limit the scope of prompts an AI system is allowed to respond to. Additionally Model Identity Protection can limit the model to responding to prompts that strictly fit to the purpose of the model/AI application."
+				},
+				{
+					"name": "Summary",
+					"value": "Adversaries may use their access to a victim organization's AI-enabled services to collect proprietary or otherwise sensitive information. As organizations adopt generative AI in centralized services for accessing an organization's data, such as with chat agents which can access retrieval augmented generation (RAG) databases and other data sources via tools, they become increasingly valuable targets for adversaries.\n\nAI agents may be configured to have access to tools and data sources that are not directly accessible by users. Adversaries may abuse this to collect data that a regular user wouldn't be able to access directly."
+				}
+			],
+			"links": [
+				{
+					"label": "URL",
+					"url": "https://atlas.mitre.org/techniques/AML.T0085"
+				}
+			],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0085.000",
+			"tactic": "collection",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0085.001",
+			"tactic": "collection",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0086",
+			"tactic": "exfiltration",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0087",
+			"tactic": "reconnaissance",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0088",
+			"tactic": "ai-attack-staging",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0089",
+			"tactic": "discovery",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0090",
+			"tactic": "credential-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0091",
+			"tactic": "lateral-movement",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0092",
+			"tactic": "defense-evasion",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0091.000",
+			"tactic": "defense-evasion",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0093",
+			"tactic": "initial-access",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0093",
+			"tactic": "persistence",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0094",
+			"tactic": "defense-evasion",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0051.002",
+			"tactic": "defense-evasion",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "AML.T0095",
+			"tactic": "reconnaissance",
+			"color": "#C8E6C9",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1674",
+			"tactic": "execution",
+			"color": "#fce93b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		}
+	],
+	"gradient": {
+		"colors": [
+			"#ff6666ff",
+			"#ffe766ff",
+			"#8ec843ff"
+		],
+		"minValue": 0,
+		"maxValue": 100
+	},
+	"legendItems": [
+		{
+			"color": "#C8E6C9",
+			"label": "ATLAS technique"
+		}
+	],
+	"metadata": [
+		{
+			"name": "atlas_data_version",
+			"value": "5.1.0"
+		}
+	],
+	"links": [],
+	"showTacticRowBackground": false,
+	"tacticRowBackground": "#dddddd",
+	"selectTechniquesAcrossTactics": true,
+	"selectSubtechniquesWithParent": false
+}
